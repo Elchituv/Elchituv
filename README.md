@@ -36,10 +36,10 @@ All projects live in the [**portfolio**](https://github.com/Elchituv/portfolio) 
 
 ```
 portfolio/
-├── AI Builder/       → AI automations, LLM pipelines, agents   (coming soon)
-├── BI Developer/     → Power BI dashboards and data models     (coming soon)
-└── Data Analyst/     → analysis projects: experiments, data-quality audits
-    └── FP&A/         → finance projects: cost of credit, revenue, promotions
+├── AI Builder/       → AI automations, LLM pipelines, agents
+├── BI Developer/     → Power BI dashboards and data models
+│   └── Finance/      → borrowing costs and promotions
+└── Data Analyst/     → experiments, audits and finance projects
 ```
 
 ## Featured projects
@@ -47,8 +47,8 @@ portfolio/
 | Project | Question | Stack | Result |
 |---|---|---|---|
 | [Coffee Cart Conversion](https://github.com/Elchituv/portfolio/tree/main/Data%20Analyst/Coffee-Cart-AB-Test) | Did a cheerful sign sell more coffee? | Python · statsmodels | +10.5 pp conversion, p < 0.001, ≈ $42 extra revenue/day |
-| [Grocery Basket Analysis](https://github.com/Elchituv/portfolio/tree/main/BI%20Developer/Grocery-Basket-Analysis) | Which products should be bundled, and for whom? | Python · pandas | Lift-based bundles, RFM segments, promo evaluation |
-| [Loan Amortization Calculator](https://github.com/Elchituv/portfolio/tree/main/BI%20Developer/Loan-Amortization-Calculator) | What does a loan — and its grace period — really cost? | Python · SQLite | Full Spitzer schedules stored and summarised in SQL |
+| [Grocery Basket Analysis](https://github.com/Elchituv/portfolio/tree/main/Data%20Analyst/Grocery-Basket-Analysis) | Which products should be bundled, and for whom? | Python · pandas | Lift-based bundles, RFM segments, promo evaluation |
+| [Loan Amortization Calculator](https://github.com/Elchituv/portfolio/tree/main/Data%20Analyst/Loan-Amortization-Calculator) | What does a loan — and its grace period — really cost? | Python · SQLite | Full Spitzer schedules stored and summarised in SQL |
 | [VetNet Data Quality Audit](https://github.com/Elchituv/portfolio/tree/main/Data%20Analyst/VetNet-Data-Quality-Audit) | Can a merged four-clinic database be trusted? | PostgreSQL | Generic column profiling + audit framework |
 | [Colony Arrival Logs Audit](https://github.com/Elchituv/portfolio/tree/main/Data%20Analyst/Colony-Arrival-Logs-Audit) | Are there impossible records in a registry? | PostgreSQL | 19 / 503 anomalies found, schema constraint added |
 
