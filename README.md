@@ -38,9 +38,11 @@ All projects live in the [**portfolio**](https://github.com/Elchituv/portfolio) 
 portfolio/
 ├── AI Builder/       → AI automations, LLM pipelines, agents
 ├── BI Developer/     → Power BI dashboards and data models
-│   └── Finance/      → borrowing costs and promotions
-└── Data Analyst/     → experiments, audits and finance projects
+├── Data Analyst/     → experiments, audits and project source files
+└── Finance/          → borrowing costs and promotions
 ```
+
+[Finance write-ups](https://github.com/Elchituv/portfolio/tree/main/Finance)
 
 ## Featured projects
 
